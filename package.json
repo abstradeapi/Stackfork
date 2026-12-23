@@ -1,0 +1,18 @@
+{
+  "name": "stackfork",
+  "version": "0.1.0",
+  "description": "Fork a whole multi-machine application stack on Virtax at one instant: consistent capture, isolated copy on a new network, fresh machine ids.",
+  "type": "module",
+  "bin": { "stackfork": "./src/cli.ts" },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "virtax": "^0.1.18"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^5.9.0"
+  }
+}
